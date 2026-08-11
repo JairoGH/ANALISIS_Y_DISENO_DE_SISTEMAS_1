@@ -1,0 +1,4 @@
+# Diagrama de Componentes
+![](assets\componentes.png)
+---
+Muestra la arquitectura cliente-servidor orientada a servicios de TrackFlow-HUB. El cliente (React) se comunica exclusivamente a través de los Servicios de Axios consumiendo la API REST expuesta por Django. En el backend, la lógica de negocio está fuertemente desacoplada en módulos independientes (Pagos, Promociones, Operadores, etc.), los cuales utilizan el ORM de Django para abstraer y unificar el acceso y persistencia de datos hacia SQL Server. Se incluye la integración de un servicio SMTP externo para el manejo del doble factor de autenticación (2FA).
